@@ -1,0 +1,152 @@
+/* ------------------------------
+   RESET & BASE STYLES
+------------------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: hsl(225, 100%, 94%); /* Blue 100 */
+  background-image: url("images/pattern-background-mobile.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+/* ------------------------------
+   CARD
+------------------------------ */
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  max-width: 350px;
+  box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+}
+
+.hero {
+  width: 100%;
+  display: block;
+}
+
+/* ------------------------------
+   TEXT CONTENT
+------------------------------ */
+h1 {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: hsl(223, 47%, 23%); /* Blue 950 */
+  margin-top: 1.75rem;
+}
+
+.description {
+  font-size: 16px;
+  color: hsl(224, 23%, 55%); /* Gray 600 */
+  padding: 0 2rem;
+  line-height: 1.6;
+  margin: 1rem 0 1.5rem;
+}
+
+/* ------------------------------
+   PLAN BOX
+------------------------------ */
+.plan-box {
+  background: hsl(225, 100%, 98%); /* Blue 50 */
+  margin: 0 1.5rem 1.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: column;
+  text-align: center;
+
+}
+
+.plan-info strong {
+  color: hsl(223, 47%, 23%);
+  font-weight: 900;
+}
+
+.plan-info span {
+  color: hsl(224, 23%, 55%);
+  font-size: 0.9rem;
+}
+
+.change {
+  margin-left: auto;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: hsl(245, 75%, 52%); /* Blue 700 */
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.change:hover {
+  color: hsl(245, 83%, 68%);
+}
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+.btn-primary {
+  background: hsl(245, 75%, 52%);
+  color: white;
+  border: none;
+  width: calc(100% - 3rem);
+  padding: 1rem;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 20px rgba(56, 41, 224, 0.2);
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: hsl(245, 83%, 68%);
+}
+
+.btn-secondary {
+  background: none;
+  border: none;
+  color: hsl(224, 23%, 55%);
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  color: hsl(223, 47%, 23%);
+}
+
+/* ------------------------------
+   ATTRIBUTION
+------------------------------ */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* ------------------------------
+   DESKTOP BACKGROUND
+------------------------------ */
+@media (min-width: 768px) {
+  body {
+    background-image: url("images/pattern-background-desktop.svg");
+  }
+}
